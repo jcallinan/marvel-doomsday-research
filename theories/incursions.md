@@ -1,5 +1,9 @@
 # Theory: incursions
 
+## December 1 archive — alleged cannon artwork
+
+[Dec. 1 ComicBookMovie report](https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsdays-multiversal-cannons-finally-revealed-as-marvel-studios-logo-gets-a-new-look-a231269) attributes new device artwork to MONOPOLY GO!; the original asset and detailed body were not independently available. [Scopely's Nov. 23 primary feature](https://www.scopely.com/en/news/behind-the-art-bringing-the-world-of-marvel-studios-avengers-doomsday-to-monopoly-go) confirms artists adapt the movie's visual language for the game, not the devices' plot function. **THEORY ONLY:** an anti-incursion machine, Reed/Doom engineering collaboration, device failure or Sentry intervention. The pre-existing studio confirmation of incursions in the TVA bridge remains intact; no mechanism upgrade. [Dec. 1 source note](../news/2026-12-01.md).
+
 ## November 15 accuracy correction — September 29 original Disney primary source predates November 13 Feige remark
 
 [**The Walt Disney Company's original September 29, 2026 feature**](https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/) explicitly describes Mobius, Casey and O.B. watching the multiverse collapse through a **chain of concurrent incursions** in *Avengers Endgame: Encore* footage (screened in September). That is **PRIMARY studio documentation dated September 29**, not newly released footage on November 15.
