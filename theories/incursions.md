@@ -1,5 +1,11 @@
 # Theory: incursions
 
+## December 2 archive — reported Talokan imagery versus incursion mechanics
+
+[Dec. 2 ComicBookMovie](https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-tv-spot-reveals-first-look-at-a-multiversal-cannon-in-a-barren-talokan-a231284) describes heroes alongside a large Avengers-branded device at Talokan, a reported film-image follow-up to Dec. 1 partner artwork. Original studio upload and frames not directly verified. **REPORTED visual comparison, not established machine purpose.** The presence of incursions already has primary Disney support (Sept. 29; see below); no upgrade to a specific mechanism, Reed/Doom collaboration, Sentry involvement, Sue's role or failure/success outcome.
+
+**Comic comparison:** [GCD New Avengers #1](https://www.comics.org/issue/1049122/) (Jan. 2, 2013 on sale) and [solicitation archive](https://comicpreviews.com/series/new-avengers-2013) support a reading path of #1–6 (Illuminati crisis), #7–8 (Wakanda/Atlantis tensions), #16.NOW (Namor/T'Challa seeking peace). Compare political/scientific cooperation rather than equating comic weapons with cinematic devices; comic Atlantis and T'Challa differ from MCU Talokan and Shuri. No direct adaptation established. [Dated ledger](../news/2026-12-02.md).
+
 ## December 1 archive — alleged cannon artwork
 
 [Dec. 1 ComicBookMovie report](https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsdays-multiversal-cannons-finally-revealed-as-marvel-studios-logo-gets-a-new-look-a231269) attributes new device artwork to MONOPOLY GO!; the original asset and detailed body were not independently available. [Scopely's Nov. 23 primary feature](https://www.scopely.com/en/news/behind-the-art-bringing-the-world-of-marvel-studios-avengers-doomsday-to-monopoly-go) confirms artists adapt the movie's visual language for the game, not the devices' plot function. **THEORY ONLY:** an anti-incursion machine, Reed/Doom engineering collaboration, device failure or Sentry intervention. The pre-existing studio confirmation of incursions in the TVA bridge remains intact; no mechanism upgrade. [Dec. 1 source note](../news/2026-12-01.md).
