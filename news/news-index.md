@@ -1,5 +1,7 @@
 # News index
 
+- **[2026-12-03 archive — Mobius on record, runtime, CCXP, Hulu and Doomquest #6](2026-12-03.md):** Dec. 2 GQ actor interview resolves earlier Mobius lead; Dec. 3 BBFC 151m 2s classification and scheduled CCXP; Dec. 2–3 reported Spider-Man bonus scene follow-up; Dec. 1 Hulu promo newly indexed; Dec. 3 trading card coverage; Dec. 2 comic release and historical TVA issue research. No authenticated new full trailer or MLB crossover.
+
 - **[2026-12-02 archive — Talokan spot, soundtrack disclosure, Tokyo promotion and incursion reading path](2026-12-02.md):** Dec. 2 reported Talokan footage and embargo reporting; Dec. 1 soundtrack cover announcement, director/actor remarks, supernatural-effects report and LEGO Odyssey tie-in; Nov. 30 official Tokyo ambassador event newly indexed. Historical New Avengers issue path; no authenticated new full trailer, MLB spot, casting or U.S. release change.
 
 - **[2026-12-01 archive — Paris Doom event, Japanese lightning spot and Russo opening remarks](2026-12-01.md):** Dec. 1 official Disneyland Paris stage show and regional French Dec. 16 date; Dec. 1 reported Steve/Thor lightning footage and two metadata-corroborated localized uploads; Nov. 30/Dec. 1 SFX-attributed opening interview; Nov. 30 MF DOOM naming interpretation and reported music tease; Dec. 1 partner artwork and Korean IMAX reporting remain unconfirmed as film mechanics/final format allocation. Historical Thor #390 and Fantastic Four #57 reading additions. No new MLB crossover or U.S. release change.
