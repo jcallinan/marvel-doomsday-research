@@ -1,5 +1,9 @@
 # Theory: incursions
 
+## December 3 archive — actor-confirmed Mobius participation, mechanism still unresolved
+
+[Owen Wilson's Dec. 2 GQ interview](https://www.gq.com/video/watch/iconic-characters-owen-wilson) establishes his work on Doomsday and interactions with other Marvel characters. This adds direct actor testimony to [Disney's Sept. 29 TVA/incursion preview description](https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/). It does not confirm an additional TVA scene, exact rules, Doom causing the incursions or attacking Loki. [Dec. 2 Kotaku](https://kotaku.com/spider-man-brand-new-day-post-credits-scene-re-release-doctor-strange-2001002649) reports a Strange/Wong re-release scene suggesting targeted people; no direct viewing or official dialogue verification. Strategic interference with defenders is a hypothesis, not established causality. Compare [Fantastic Four #353](https://www.comics.org/issue/49969/) and [Doomquest #6 (2026)](https://www.midtowncomics.com/p/2597505-doomquest-6-cover-a-regular-alex-ross-cover/) for time policing versus time alteration. No film mechanism confidence upgrade. [Ledger](../news/2026-12-03.md).
+
 ## December 2 archive — reported Talokan imagery versus incursion mechanics
 
 [Dec. 2 ComicBookMovie](https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-tv-spot-reveals-first-look-at-a-multiversal-cannon-in-a-barren-talokan-a231284) describes heroes alongside a large Avengers-branded device at Talokan, a reported film-image follow-up to Dec. 1 partner artwork. Original studio upload and frames not directly verified. **REPORTED visual comparison, not established machine purpose.** The presence of incursions already has primary Disney support (Sept. 29; see below); no upgrade to a specific mechanism, Reed/Doom collaboration, Sentry involvement, Sue's role or failure/success outcome.
