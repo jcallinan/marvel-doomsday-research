@@ -1,5 +1,13 @@
 # Trailers, teasers, TV spots and sports promotions
 
+## December 3 archive — Hulu crossover and Sony re-release follow-up
+
+**CONFIRMED promotion, original Dec. 1:** [Hulu's Only Doom in the Building](https://www.youtube.com/watch?v=UBNeaOIScZY) is a title-sequence mashup; [Dec. 1 coverage](https://www.laughingplace.com/disney-entertainment/only-doom-building-avengers-doomsday-only-murders-building/) describes familiar fights, and [secondary metadata](https://viralshooter.com/v/UBNeaOIScZY) lists 0:58. Distinct ad, no authenticated unique film frames, timecodes or canon crossover.
+
+**REPORTED Dec. 2–3 follow-up:** [Kotaku](https://kotaku.com/spider-man-brand-new-day-post-credits-scene-re-release-doctor-strange-2001002649) discusses the Strange/Wong bonus scene in overseas Spider-Man re-release screenings; [Tbreak](https://tbreak.com/spider-man-brand-new-day-doctor-strange-returns/) describes Strange in the re-release promotion. [Candidate Sony post](https://x.com/SpiderManMovie/status/2128183583257100679) inaccessible. No direct review, no leak links or timecodes; do not treat as another Doomsday theatrical trailer or confirmed final-cut casting.
+
+[CCXP official schedule](https://ccxp.com.br/en/schedule/cqbyoeiu2qk77kmzua5jtw86/) lists Dec. 3 19:00 São Paulo presentation, upcoming at checkpoint, not yet a public video. [Disney Video](https://video.disney.com/marvel), [Marvel Japan](https://marvel.disney.co.jp/movie/avengers-doomsday), and [MLB](https://www.mlb.com/news/avengers-doomsday-game-1-of-the-2026-world-series) checked; no new full trailer or MLB crossover authenticated. [Dec. 1 Marvel soundtrack video description](https://www.youtube.com/watch?v=NpOw_Ef7rR4) independently corroborates already indexed music announcement. [Source ledger](../news/2026-12-03.md).
+
 ## December 2 archive — reported Talokan edit, soundtrack variants and partner events
 
 **REPORTED footage:** [Dec. 2 ComicBookMovie](https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-tv-spot-reveals-first-look-at-a-multiversal-cannon-in-a-barren-talokan-a231284) describes an Avengers-branded machine in exposed Talokan with Fantastic Four members, Namor, Black Panther and M'Baku. [Embedded repost](https://t.co/gUfHtUmY7u) is not studio provenance. No directly verified timestamps, unique frames or device mechanism. [Dec. 1 effects report](https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-tv-spot-and-fortnite-tie-in-reveals-first-look-at-doctor-dooms-spoiler-army-a231275) describes defensive magic around Doom; edit identity and novelty unknown, undead army is interpretation.
