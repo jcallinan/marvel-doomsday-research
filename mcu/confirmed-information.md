@@ -1,5 +1,9 @@
 # Avengers: Doomsday — verified facts tracker
 
+## December 4 archive — confirmed promotions, no casting upgrade
+
+**CONFIRMED:** [Marvel's Dec. 3 NFL announcement](https://www.youtube.com/watch?v=zilOvePz6wI) promises an ESPN special look; Pratt's ad appearance does not confirm Star-Lord. [Marvel's Dec. 3 Thunderbolts* podcast](https://www.youtube.com/watch?v=RDX8-PYVzYM) revisits Sentry and the team's lead-in. [Universal Music Dec. 4](https://www.universalmusic.ca/2026/12/04/sienna-spiro-releases-her-gorgeously-ominous-avengers-doomsday-cover-of-the-end-of-the-world/) confirms single/video out and soundtrack Dec. 11. [Marvel Japan Dec. 4](https://marvel.disney.co.jp/movie/avengers-doomsday/news/20261204_02) confirms Nov. 27 campaign debut and Dec. 12 TV retrospective. **REPORTED:** [CCXP Dec. 3 preview descriptions](https://www.omelete.co/movies/avengers-doctor-doom-gets-a-fight-scene-between-avengers-x-men-and-doom-at-ccxp); no authenticated public full footage, exact powers, Loki fate, or new casting. U.S. Dec. 18 unchanged on [Disney Movies](https://movies.disney.com/avengers-doomsday). [Source ledger](../news/2026-12-04.md).
+
 ## December 3 archive — actor confirmation and classified theatrical runtime
 
 **ON RECORD, original Dec. 2:** [Owen Wilson's original GQ interview and transcript](https://www.gq.com/video/watch/iconic-characters-owen-wilson) confirms working on Doomsday as Mobius and interacting with other Marvel characters. Supersedes November 15's unverified interview lead, not a new studio cast-list announcement. [Disney's Sept. 29 Encore feature](https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/) already documented Mobius, Casey, O.B. and Doom collecting Banner in preview material; purpose unknown. Final-cut scene duration and role unknown. [Disney+ cast guide revised Dec. 2](https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters) does not list Mobius.
