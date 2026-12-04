@@ -1,5 +1,9 @@
 # Theory: incursions
 
+## December 4 archive — CCXP dialogue and competing explanations
+
+[Omelete Dec. 3](https://www.omelete.co/movies/avengers-doctor-doom-gets-a-fight-scene-between-avengers-x-men-and-doom-at-ccxp) reports Thor invokes his brother while fighting Doom and Reed questions Victor. This may connect the conflict to Loki's multiversal role, but could equally indicate defense of Loki, a personal grievance, or a different objective. No direct proof of Loki's fate, transfer of multiversal powers or cause of the incursions. Tower and Sentinel battle reports add context for team cooperation, not a validated anti-incursion mechanism. [Source ledger](../news/2026-12-04.md).
+
 ## December 3 archive — actor-confirmed Mobius participation, mechanism still unresolved
 
 [Owen Wilson's Dec. 2 GQ interview](https://www.gq.com/video/watch/iconic-characters-owen-wilson) establishes his work on Doomsday and interactions with other Marvel characters. This adds direct actor testimony to [Disney's Sept. 29 TVA/incursion preview description](https://thewaltdisneycompany.com/news/russo-brothers-avengers-endgame-doomsday/). It does not confirm an additional TVA scene, exact rules, Doom causing the incursions or attacking Loki. [Dec. 2 Kotaku](https://kotaku.com/spider-man-brand-new-day-post-credits-scene-re-release-doctor-strange-2001002649) reports a Strange/Wong re-release scene suggesting targeted people; no direct viewing or official dialogue verification. Strategic interference with defenders is a hypothesis, not established causality. Compare [Fantastic Four #353](https://www.comics.org/issue/49969/) and [Doomquest #6 (2026)](https://www.midtowncomics.com/p/2597505-doomquest-6-cover-a-regular-alex-ross-cover/) for time policing versus time alteration. No film mechanism confidence upgrade. [Ledger](../news/2026-12-03.md).
