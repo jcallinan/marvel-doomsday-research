@@ -1,5 +1,15 @@
 # Trailers, teasers, TV spots and sports promotions
 
+## December 4 archive — CCXP screening, sports and gaming promotions
+
+- **REPORTED exclusive film footage, Dec. 3:** [Omelete](https://www.omelete.co/movies/avengers-doctor-doom-gets-a-fight-scene-between-avengers-x-men-and-doom-at-ccxp) and [CCXP recap](https://www.9to5marvel.com/avengers-doomsday-ccxp-panel-downey-new-footage/) describe extended tower and combat scenes; no authorized full screening video, frame comparison or timestamps.
+- **CONFIRMED Dec. 3 official upload:** [Marvel NFL announcement](https://www.youtube.com/watch?v=zilOvePz6wI). [Reporting](https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-promo-stars-chris-evans-chris-hemsworth-and-chris-pratt-is-star-lord-returning-a231319) identifies Pratt in the ad, not confirmed movie casting. ESPN special look anticipated Dec. 7.
+- **CONFIRMED Dec. 3 promotion:** [Avengers Fortnite video](https://t.co/neaqyvJsZY), corroborated by [Laughing Place](https://www.laughingplace.com/disney-entertainment/fortnite-avengers-doomsday/). Battle Royale content Dec. 5; distinct from LEGO Odyssey, not a movie trailer.
+- **CONFIRMED Nov. 27 theatrical debut / Dec. 4 public announcement:** [Japan anti-piracy video](https://youtu.be/2KA-tjAtjsY), [official distributor statement](https://marvel.disney.co.jp/movie/avengers-doomsday/news/20261204_02). Custom ad; no canon implications. Dec. 12 Fuji TV special announced, footage unspecified.
+- **CONFIRMED Dec. 3 retrospective:** [Thunderbolts* podcast](https://www.youtube.com/watch?v=RDX8-PYVzYM). **CONFIRMED Dec. 4 soundtrack video release:** [label announcement with official watch link](https://www.universalmusic.ca/2026/12/04/sienna-spiro-releases-her-gorgeously-ominous-avengers-doomsday-cover-of-the-end-of-the-world/). Neither establishes novel movie scenes.
+
+[Disney Video](https://video.disney.com/marvel) still lists 3:15 final trailer; no new MLB crossover authenticated. [Source ledger](../news/2026-12-04.md).
+
 ## December 3 archive — Hulu crossover and Sony re-release follow-up
 
 **CONFIRMED promotion, original Dec. 1:** [Hulu's Only Doom in the Building](https://www.youtube.com/watch?v=UBNeaOIScZY) is a title-sequence mashup; [Dec. 1 coverage](https://www.laughingplace.com/disney-entertainment/only-doom-building-avengers-doomsday-only-murders-building/) describes familiar fights, and [secondary metadata](https://viralshooter.com/v/UBNeaOIScZY) lists 0:58. Distinct ad, no authenticated unique film frames, timecodes or canon crossover.
