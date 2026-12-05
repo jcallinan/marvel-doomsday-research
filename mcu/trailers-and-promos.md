@@ -1,5 +1,16 @@
 # Trailers, teasers, TV spots and sports promotions
 
+## December 5 archive — public clip and expanded screening reports
+
+- **CONFIRMED Dec. 4 public release:** [ABC/GMA exclusive clip](https://abcnews.com/video/138660209/); [publisher interview](https://video.goodmorningamerica.com/culture/story/avengers-doomsday-cast-talks-highly-anticipated-marvel-film-138653756) and [TheWrap](https://www.thewrap.com/creative-content/movies/avengers-doomsday-sneak-peek-robert-downey-jr-pedro-pascal-gma/) describe Thor, Doom and Reed. Overlaps previously reported CCXP material; public availability is the novelty, not a second full trailer. No verified timecodes.
+- **REPORTED Dec. 4 Gold Coast preview:** [The Direct](https://thedirect.com/article/avengers-doomsday-tva-steve-peggy-loki) and [The AU Review, Dec. 5](https://www.theaureview.com/watch/chris-hemsworth-thor-doomsday/) report approximately 15–16 minutes of nonconsecutive scenes. The Loki/Steve and X-Mansion sequences extend previously described material. No authenticated public full preview; overlapping CCXP action not counted twice.
+- **CONFIRMED Dec. 4 upload:** [Marvel Entertainment — Big potatoes await](https://www.youtube.com/watch?v=3KlSDsULsyg). Yelena marketing sketch; [ComingSoon](https://www.comingsoon.net/movies/news/2238628-florence-pugh-handed-pig-potatoes-avengers-doomsday-video/xwp_curated_content) describes the callback; novel film frames unverified.
+- **REPORTED Dec. 4–5 TV spot:** [ComicBookMovie, Dec. 5](https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-tv-spot-reveals-new-look-at-doctor-doom-and-magneto-and-confirms-another-plot-leak-a231348?rc=np) describes Magneto and Latveria; original distributor upload and universe identity unknown.
+- **REPORTED Dec. 5 faction campaign:** [ComicBook.com](https://comicbook.com/movies/news/epic-doomsday-teasers-defy-the-movies-trailers-reveal-5-hero-teams/) embeds six circulating edits (Avengers, X-Men, Fantastic Four, TVA, Wakanda/Namor, Doom); one campaign, original studio videos and novel frames unverified.
+- **CORROBORATED Dec. 4 theatrical tie-in:** [EW](https://ew.com/avengers-doomsday-x-men-post-credits-scenes-spider-man-brand-new-day-extended-cut-12295922) and [Nerdist](https://nerdist.com/article/spider-man-brand-new-day-rerelease-post-credits-scene-explained/) upgrade the previous leak-based Strange/Wong entry. Not a trailer or a publicly authenticated full clip.
+
+[Disney Video](https://video.disney.com/marvel) still lists the 3:15 final trailer first; no new indexed [MLB](https://www.mlb.com/news/avengers-doomsday-game-1-of-the-2026-world-series) crossover. [Source ledger and limitations](../news/2026-12-05.md).
+
 ## December 4 archive — CCXP screening, sports and gaming promotions
 
 - **REPORTED exclusive film footage, Dec. 3:** [Omelete](https://www.omelete.co/movies/avengers-doctor-doom-gets-a-fight-scene-between-avengers-x-men-and-doom-at-ccxp) and [CCXP recap](https://www.9to5marvel.com/avengers-doomsday-ccxp-panel-downey-new-footage/) describe extended tower and combat scenes; no authorized full screening video, frame comparison or timestamps.
