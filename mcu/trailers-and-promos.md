@@ -1,5 +1,9 @@
 # Trailers, teasers, TV spots and sports promotions
 
+## December 7 archive — scheduled preview, not a released asset
+
+[Marvel's November 23 final trailer](https://www.youtube.com/watch?v=Wb8Tq_HD4E8) remains the authenticated full trailer. [December 3 NFL announcement](https://www.youtube.com/watch?v=zilOvePz6wI) anticipates tonight's ESPN special look; no release or novel frames verified at midday. [December 6 Rome and HD reissue audit](../news/2026-12-06.md) records the reported screening and quality upgrade separately from new footage. No new MLB asset authenticated; channel inspection incomplete. [December 7 ledger](../news/2026-12-07.md).
+
 ## December 5 archive — public clip and expanded screening reports
 
 - **CONFIRMED Dec. 4 public release:** [ABC/GMA exclusive clip](https://abcnews.com/video/138660209/); [publisher interview](https://video.goodmorningamerica.com/culture/story/avengers-doomsday-cast-talks-highly-anticipated-marvel-film-138653756) and [TheWrap](https://www.thewrap.com/creative-content/movies/avengers-doomsday-sneak-peek-robert-downey-jr-pedro-pascal-gma/) describe Thor, Doom and Reed. Overlaps previously reported CCXP material; public availability is the novelty, not a second full trailer. No verified timecodes.
