@@ -1,5 +1,9 @@
 # News index
 
+- **[2026-12-07 — Seoul press conference and historical X-Men research](2026-12-07.md):** December 7 on-record characterization and regional promotion; historical Uncanny X-Men #145 publisher research. No authenticated new public footage or US date change.
+
+- **[2026-12-06 — Rome screening and HD clip audit](2026-12-06.md):** December 6 municipal event schedule and attendee report; HD reissue reported, unique frames unverified. Backfilled index link after successful file retrieval December 7.
+
 - **[2026-12-05 archive — Gold Coast preview, GMA clip, Spider-Man evidence upgrade and team promos](2026-12-05.md):** Dec. 4 Australian screening details (Dec. 4–5 attendee reports), official GMA clip and Yelena short; Dec. 4 theatrical tie-in corroboration; Dec. 4–5 reported Magneto spot and Dec. 5 faction campaign. Historical Dark Avengers/Sentry research, Dec. 3 merchandise backfill. No authenticated new full trailer, MLB spot or U.S. date change.
 
 - **[2026-12-04 archive — CCXP footage reports, NFL/Fortnite promos, soundtrack release and Japan campaign](2026-12-04.md):** Dec. 3 CCXP screening follow-up, official NFL and Fortnite announcements and Thunderbolts* podcast; Dec. 4 label-confirmed single release and Japan campaign (Nov. 27 theatrical debut), Gold Coast event; historical mind/identity comic research. No authenticated new public full trailer, MLB crossover or U.S. date change.
