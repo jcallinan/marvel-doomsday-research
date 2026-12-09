@@ -1,5 +1,9 @@
 # Avengers: Doomsday — verified facts tracker
 
+## December 9 archive — actor/director statements and official clips
+
+[Variety, Dec. 9](https://au.variety.com/2026/film/global/robert-downey-jr-doom-sue-reed-history-avengers-doomsday-43397/) reports Downey's Dec. 8 London remarks about Victor's existing history with the Fantastic Four and Sue. [Gizmodo, Dec. 8](https://gizmodo.com/we-now-have-one-fact-about-doctor-doom-in-avengers-doomsday-2000850038) attributes sole-Victor casting to Joe Russo; this does not exclude every possible disguise or robotic duplicate. Both are on-record as reported, not independently reviewed film scenes. [Marvel's Dec. 8 official clip](https://www.youtube.com/watch?v=qfp8ZMglYvQ) retains Dec. 18 US release. [Dec. 8](../news/2026-12-08.md) and [Dec. 9](../news/2026-12-09.md) ledgers.
+
 ## December 7 archive — on-record Seoul comments
 
 [The Korea Herald, December 7](https://www.koreaherald.com/article/10961496) attributes to Feige the December 16 Korean opening and to Evans and Hemsworth comments about returning and leadership/fatherhood. These are on-record as reported, not new casting or plot mechanics. [Disney's December 1 overview](https://www.disneyplus.com/explore/articles/avengers-doomsday) retains US December 18. [December 7 ledger](../news/2026-12-07.md).
