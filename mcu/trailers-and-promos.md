@@ -1,5 +1,11 @@
 # Trailers, teasers, TV spots and sports promotions
 
+## December 9 archive — December 7–8 releases backfilled
+
+- Dec. 7: [Thor & Steve](https://www.youtube.com/watch?v=Grd_L0JjeOk), [Disney catalog](https://video.disney.com/marvel) lists 47 seconds; reported Mjolnir reunion.
+- Dec. 7 ESPN: [online teaser](https://www.youtube.com/watch?v=iUmHyeNfcXo), [Dec. 8 campaign report](https://www.laughingplace.com/disney-entertainment/rdj-doctor-doom-monday-night-football/) documents two Downey promos and teaser. Broadcast and online edit not counted twice; unique frames unverified.
+- Dec. 8: [Marvel official We've Got Trust Issues](https://www.youtube.com/watch?v=qfp8ZMglYvQ), [reported scene context](https://www.laughingplace.com/disney-entertainment/avengers-doomsday-x-men-clip/) concerns cross-team distrust. No independent timecodes or new MLB asset established. [Dated ledger](../news/2026-12-08.md).
+
 ## December 7 archive — scheduled preview, not a released asset
 
 [Marvel's November 23 final trailer](https://www.youtube.com/watch?v=Wb8Tq_HD4E8) remains the authenticated full trailer. [December 3 NFL announcement](https://www.youtube.com/watch?v=zilOvePz6wI) anticipates tonight's ESPN special look; no release or novel frames verified at midday. [December 6 Rome and HD reissue audit](../news/2026-12-06.md) records the reported screening and quality upgrade separately from new footage. No new MLB asset authenticated; channel inspection incomplete. [December 7 ledger](../news/2026-12-07.md).
