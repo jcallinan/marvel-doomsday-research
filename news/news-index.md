@@ -1,5 +1,9 @@
 # News index
 
+- **[2026-12-09 — Victor's Fantastic Four history](2026-12-09.md):** Dec. 8 London remarks published Dec. 9 by Variety; relationship with Sue and Reed, not confirmed romance or Battleworld outcome.
+
+- **[2026-12-08 — NFL campaign and public clips](2026-12-08.md):** Backfilled Dec. 9; Dec. 7 NFL and Thor/Steve, Dec. 8 X-Men clip and sole-Victor director report.
+
 - **[2026-12-07 — Seoul press conference and historical X-Men research](2026-12-07.md):** December 7 on-record characterization and regional promotion; historical Uncanny X-Men #145 publisher research. No authenticated new public footage or US date change.
 
 - **[2026-12-06 — Rome screening and HD clip audit](2026-12-06.md):** December 6 municipal event schedule and attendee report; HD reissue reported, unique frames unverified. Backfilled index link after successful file retrieval December 7.
