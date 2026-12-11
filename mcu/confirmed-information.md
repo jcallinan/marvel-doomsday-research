@@ -1,5 +1,9 @@
 # Avengers: Doomsday — verified facts tracker
 
+## December 11 archive — casting and label metadata
+
+[EW Dec. 10](https://ew.com/iman-vellani-joins-avengers-doomsday-as-kamala-khan-12363440) corroborates Marvel's official Kamala Khan casting reveal; no formal Young Avengers team confirmed. [Universal Music Japan](https://www.universal-music.co.jp/marvel-studio/products/00050087617059/) lists the Dec. 11 soundtrack and 29 tracks. [Disney](https://movies.disney.com/avengers-doomsday) identifies Latverian Witches in a photo (original date unknown; corroborates earlier coven reporting) and retains PG-13 and Dec. 18 US release. [Dec. 11 ledger](../news/2026-12-11.md).
+
 ## December 9 archive — actor/director statements and official clips
 
 [Variety, Dec. 9](https://au.variety.com/2026/film/global/robert-downey-jr-doom-sue-reed-history-avengers-doomsday-43397/) reports Downey's Dec. 8 London remarks about Victor's existing history with the Fantastic Four and Sue. [Gizmodo, Dec. 8](https://gizmodo.com/we-now-have-one-fact-about-doctor-doom-in-avengers-doomsday-2000850038) attributes sole-Victor casting to Joe Russo; this does not exclude every possible disguise or robotic duplicate. Both are on-record as reported, not independently reviewed film scenes. [Marvel's Dec. 8 official clip](https://www.youtube.com/watch?v=qfp8ZMglYvQ) retains Dec. 18 US release. [Dec. 8](../news/2026-12-08.md) and [Dec. 9](../news/2026-12-09.md) ledgers.
