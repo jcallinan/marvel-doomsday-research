@@ -1,5 +1,9 @@
 # News index
 
+- **[2026-12-11 — soundtrack and evidence audit](2026-12-11.md):** Dec. 11 label listing of 29 tracks; Disney witches photo corroborates earlier reporting, original photo date unknown. No new authenticated trailer or date change.
+
+- **[2026-12-10 — Kamala casting and Shanghai](2026-12-10.md):** Backfilled Dec. 11; Dec. 10 official casting reveal as reported by EW, Shanghai event and unverified regional trailer; Dec. 9 crossover footage report.
+
 - **[2026-12-09 — Victor's Fantastic Four history](2026-12-09.md):** Dec. 8 London remarks published Dec. 9 by Variety; relationship with Sue and Reed, not confirmed romance or Battleworld outcome.
 
 - **[2026-12-08 — NFL campaign and public clips](2026-12-08.md):** Backfilled Dec. 9; Dec. 7 NFL and Thor/Steve, Dec. 8 X-Men clip and sole-Victor director report.
