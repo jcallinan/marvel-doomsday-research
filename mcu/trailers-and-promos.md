@@ -1,5 +1,9 @@
 # Trailers, teasers, TV spots and sports promotions
 
+## December 11 archive — regional and casting promotion audit
+
+[Dec. 10 Shanghai event](https://www.laughingplace.com/disney-entertainment/avengers-doomsday-tour-shanghai/) and [reported regional trailer](https://www.9to5marvel.com/avengers-doomsday/): public upload and novel frames unverified. [Dec. 9 crossover report](https://comicbook.com/movies/news/doomsdays-real-housewives-video-is-weird-but-offers-lots-of-unseen-avengers-vs-x-men-footage/) describes combat footage; original upload unverified. [Dec. 10 podcast casting reveal](https://ew.com/iman-vellani-joins-avengers-doomsday-as-kamala-khan-12363440) is a casting promotion, not a movie clip. [Disney catalog](https://movies.disney.com/avengers-doomsday) retains prior clips. No new MLB edit authenticated. [Ledger](../news/2026-12-10.md).
+
 ## December 9 archive — December 7–8 releases backfilled
 
 - Dec. 7: [Thor & Steve](https://www.youtube.com/watch?v=Grd_L0JjeOk), [Disney catalog](https://video.disney.com/marvel) lists 47 seconds; reported Mjolnir reunion.
