@@ -1,5 +1,9 @@
 # Theory: *Secret Wars* connections
 
+## December 12 archive — occult allies, not a film ending
+
+[Disney Parks Dec. 11](https://disneyparksblog.com/disney-experiences/avengers-doomsday-at-disney-parks/) describes Haazareth magic and loyalty in park continuity. Compare the existing Unthinkable and Triumph and Torment research; no confirmed Mephisto bargain or Strange alliance. Reported countdown imagery of a parallel Earth does not identify universes or establish the final incursion. Preserve prior evidence classifications for the 2027 composite world and unconfirmed 2026 ending. [Ledger](../news/2026-12-12.md).
+
 ## December 9 archive — personal history, not confirmed family replacement
 
 [Variety's Dec. 9 report of Dec. 8 London remarks](https://au.variety.com/2026/film/global/robert-downey-jr-doom-sue-reed-history-avengers-doomsday-43397/) supports a preexisting Victor/Fantastic Four relationship including Sue. Compare [Marvel's 2015 Secret Wars guide](https://share.marvel.com/comics/discover/508/secret-wars) and [Sue/Doom precedents](../comics/storylines/sue-storm-doctor-doom-comic-precedents.md). Personal rivalry and family dynamics merit closer reading; romance, replacement of Reed, God Emperor title and Doomsday's ending remain speculative. Preserve earlier distinction between the 2027 composite-world premise and the 2026 ending. [Dec. 9 ledger](../news/2026-12-09.md).
