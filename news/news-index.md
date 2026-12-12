@@ -1,5 +1,7 @@
 # News index
 
+- **[2026-12-12 — Haazareth identification and countdown campaign](2026-12-12.md):** Dec. 11 official park names and reported social countdown assets; Dec. 10 official Xbox partner promo backfilled; Dec. 11–12 interviews and unverified theater credits claim. Historical occult comic parallels, no new verified film mechanics or US date change.
+
 - **[2026-12-11 — soundtrack and evidence audit](2026-12-11.md):** Dec. 11 label listing of 29 tracks; Disney witches photo corroborates earlier reporting, original photo date unknown. No new authenticated trailer or date change.
 
 - **[2026-12-10 — Kamala casting and Shanghai](2026-12-10.md):** Backfilled Dec. 11; Dec. 10 official casting reveal as reported by EW, Shanghai event and unverified regional trailer; Dec. 9 crossover footage report.
