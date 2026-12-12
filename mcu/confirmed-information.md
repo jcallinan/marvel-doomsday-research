@@ -1,5 +1,9 @@
 # Avengers: Doomsday — verified facts tracker
 
+## December 12 archive — official park names and partner promotion
+
+[Disney Parks Dec. 11](https://disneyparksblog.com/disney-experiences/avengers-doomsday-at-disney-parks/) names Emerald, Amethyst and Heliodor Haazareth as Doom's Latverian magical allies in the park experience. [Disney film page](https://movies.disney.com/avengers-doomsday) identifies Latverian Witches but does not establish their individual film names or park plot as film canon. [Xbox Dec. 10](https://news.xbox.com/en-us/2026/12/10/xbox-avengers-doomsday-doombox-controller/) confirms partner campaign. Cumberbatch comments remain ambiguous; no casting upgrade. US Dec. 18 unchanged. [Ledger](../news/2026-12-12.md).
+
 ## December 11 archive — casting and label metadata
 
 [EW Dec. 10](https://ew.com/iman-vellani-joins-avengers-doomsday-as-kamala-khan-12363440) corroborates Marvel's official Kamala Khan casting reveal; no formal Young Avengers team confirmed. [Universal Music Japan](https://www.universal-music.co.jp/marvel-studio/products/00050087617059/) lists the Dec. 11 soundtrack and 29 tracks. [Disney](https://movies.disney.com/avengers-doomsday) identifies Latverian Witches in a photo (original date unknown; corroborates earlier coven reporting) and retains PG-13 and Dec. 18 US release. [Dec. 11 ledger](../news/2026-12-11.md).
