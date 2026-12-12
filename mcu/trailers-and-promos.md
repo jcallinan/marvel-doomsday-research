@@ -1,5 +1,9 @@
 # Trailers, teasers, TV spots and sports promotions
 
+## December 12 archive — December 10–11 campaign assets
+
+[Dec. 11 reporting](https://comicbookmovie.com/avengers/avengers-doomsday/update-avengers-doomsday-7-day-countdown-features-mf-dooms-all-caps-and-major-doctor-doom-aura-farming-a231468?rc=nm) describes two social edits: MF DOOM montage and 30-second countdown. [Reported studio media link](https://pic.twitter.com/VfdFqUZ9HD) and [second spot link](https://t.co/jbr23Qc0hY) not independently played; unique frames and timestamps unverified. [Official Xbox Dec. 10 video](https://www.youtube.com/watch?v=bk91Qql_mcU) is partner creative. No new MLB crossover or full trailer authenticated. [Ledger](../news/2026-12-12.md).
+
 ## December 11 archive — regional and casting promotion audit
 
 [Dec. 10 Shanghai event](https://www.laughingplace.com/disney-entertainment/avengers-doomsday-tour-shanghai/) and [reported regional trailer](https://www.9to5marvel.com/avengers-doomsday/): public upload and novel frames unverified. [Dec. 9 crossover report](https://comicbook.com/movies/news/doomsdays-real-housewives-video-is-weird-but-offers-lots-of-unseen-avengers-vs-x-men-footage/) describes combat footage; original upload unverified. [Dec. 10 podcast casting reveal](https://ew.com/iman-vellani-joins-avengers-doomsday-as-kamala-khan-12363440) is a casting promotion, not a movie clip. [Disney catalog](https://movies.disney.com/avengers-doomsday) retains prior clips. No new MLB edit authenticated. [Ledger](../news/2026-12-10.md).
