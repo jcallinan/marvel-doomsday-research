@@ -1,5 +1,9 @@
 # Avengers: Doomsday — verified facts tracker
 
+## December 13 archive — premiere event and director interview
+
+[Official Disney+ event listing](https://www.disneyplus.com/browse/entity-5bc2d42d-be58-4356-9615-2aba0c36d948) confirms Los Angeles premiere coverage; [ABC December 11](https://abcnews.com/culture/story/avengers-doomsday-film-what-to-know/?id=138856236) gives December 14 at 9 PM ET. Earlier announcement, newly indexed direct link; not a feature-film stream. [GamesRadar director interview](https://www.gamesradar.com/entertainment/marvel-movies/the-russo-brothers-say-there-are-so-many-surprises-in-avengers-doomsday-that-havent-been-revealed-including-unannounced-characters-see-this-sooner-rather-than-later/) reports undisclosed characters, not specific casting confirmation. [Disney film page](https://movies.disney.com/avengers-doomsday) retains PG-13 and US December 18. [Ledger](../news/2026-12-13.md).
+
 ## December 12 archive — official park names and partner promotion
 
 [Disney Parks Dec. 11](https://disneyparksblog.com/disney-experiences/avengers-doomsday-at-disney-parks/) names Emerald, Amethyst and Heliodor Haazareth as Doom's Latverian magical allies in the park experience. [Disney film page](https://movies.disney.com/avengers-doomsday) identifies Latverian Witches but does not establish their individual film names or park plot as film canon. [Xbox Dec. 10](https://news.xbox.com/en-us/2026/12/10/xbox-avengers-doomsday-doombox-controller/) confirms partner campaign. Cumberbatch comments remain ambiguous; no casting upgrade. US Dec. 18 unchanged. [Ledger](../news/2026-12-12.md).
