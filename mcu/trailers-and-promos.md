@@ -1,5 +1,9 @@
 # Trailers, teasers, TV spots and sports promotions
 
+## December 13 archive — reported TV spot and premiere event
+
+[December 13 report](https://comicbookmovie.com/avengers/avengers-doomsday/new-avengers-doomsday-teaser-shows-thor-giving-steve-rogers-a-major-power-upgrade-a231487?rc=nm) describes Thor charging Mjolnir and Steve recalling it, plus Ant-Man/Cyclops shots. Original studio URL, energy identification, unique frames and timecodes unverified. Compare [December 7 official clip](https://www.youtube.com/watch?v=Grd_L0JjeOk) and [December 8 hero montage report](https://comicbook.com/movies/news/ant-man-mr-fantastic-show-off-their-powers-in-new-doomsday-character-teaser-video/). [Disney+ premiere event](https://www.disneyplus.com/browse/entity-5bc2d42d-be58-4356-9615-2aba0c36d948) is red-carpet promotion, not a film stream. No new MLB crossover authenticated. [Ledger](../news/2026-12-13.md).
+
 ## December 12 archive — December 10–11 campaign assets
 
 [Dec. 11 reporting](https://comicbookmovie.com/avengers/avengers-doomsday/update-avengers-doomsday-7-day-countdown-features-mf-dooms-all-caps-and-major-doctor-doom-aura-farming-a231468?rc=nm) describes two social edits: MF DOOM montage and 30-second countdown. [Reported studio media link](https://pic.twitter.com/VfdFqUZ9HD) and [second spot link](https://t.co/jbr23Qc0hY) not independently played; unique frames and timestamps unverified. [Official Xbox Dec. 10 video](https://www.youtube.com/watch?v=bk91Qql_mcU) is partner creative. No new MLB crossover or full trailer authenticated. [Ledger](../news/2026-12-12.md).
