@@ -1,5 +1,7 @@
 # News index
 
+- **[2026-12-13 — reported Thor/Steve spot and premiere verification](2026-12-13.md):** Dec. 13 secondary spot reporting; Dec. 11 director interview and direct Disney+ premiere listing newly indexed. Dec. 8 hero montage comparison; no authenticated unique frames, new MLB crossover or theory upgrade.
+
 - **[2026-12-12 — Haazareth identification and countdown campaign](2026-12-12.md):** Dec. 11 official park names and reported social countdown assets; Dec. 10 official Xbox partner promo backfilled; Dec. 11–12 interviews and unverified theater credits claim. Historical occult comic parallels, no new verified film mechanics or US date change.
 
 - **[2026-12-11 — soundtrack and evidence audit](2026-12-11.md):** Dec. 11 label listing of 29 tracks; Disney witches photo corroborates earlier reporting, original photo date unknown. No new authenticated trailer or date change.
