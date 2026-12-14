@@ -1,5 +1,9 @@
 # Theory: *Secret Wars* connections
 
+## December 14 archive — identity denial and reported magnetic confrontation
+
+[JOE Dec. 13](https://www.joe.ie/movies-tv/avengers-doomsday-cillian-murphy-dr-doom-colin-farrell-russo-brothers-interview-899543) directly contradicts Murphy-as-Doom speculation via Joe Russo's denial. [Dark Horizons Dec. 13](https://www.darkhorizons.com/doom-vs-magneto-in-avengers-fight-clip/) describes Magneto attacking Doom; mechanism of resistance remains unknown. [Marvel One World Under Doom guide](https://share.marvel.com/comics/discover/2493/one-world-under-doom) supplies magical-power precedent, not proof of film mechanics. No Battleworld or God Emperor upgrade. [Ledger](../news/2026-12-14.md).
+
 ## December 12 archive — occult allies, not a film ending
 
 [Disney Parks Dec. 11](https://disneyparksblog.com/disney-experiences/avengers-doomsday-at-disney-parks/) describes Haazareth magic and loyalty in park continuity. Compare the existing Unthinkable and Triumph and Torment research; no confirmed Mephisto bargain or Strange alliance. Reported countdown imagery of a parallel Earth does not identify universes or establish the final incursion. Preserve prior evidence classifications for the 2027 composite world and unconfirmed 2026 ending. [Ledger](../news/2026-12-12.md).
