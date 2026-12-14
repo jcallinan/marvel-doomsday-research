@@ -1,5 +1,9 @@
 # Trailers, teasers, TV spots and sports promotions
 
+## December 14 archive — partner clip and official featurette
+
+Dec. 13 [Fortnite Reload video link recovered from Geektown embed](https://www.youtube.com/watch?v=DfVoi9rCOTg); [Dec. 13 Dark Horizons report](https://www.darkhorizons.com/doom-vs-magneto-in-avengers-fight-clip/) describes extended Magneto/Doom confrontation. Direct playback and unique frames unverified. Dec. 14 [Disney announcement](https://thewaltdisneycompany.com/news/tiktok-on-disney-plus-launch/) links [A Special Look](https://www.disneyplus.com/browse/entity-29e7912c-3d41-400d-9565-fba475559b48), five minutes, TV-14; exact upload date and scenes unverified. Creator content is separate from theatrical footage. [Ledger](../news/2026-12-14.md).
+
 ## December 13 archive — reported TV spot and premiere event
 
 [December 13 report](https://comicbookmovie.com/avengers/avengers-doomsday/new-avengers-doomsday-teaser-shows-thor-giving-steve-rogers-a-major-power-upgrade-a231487?rc=nm) describes Thor charging Mjolnir and Steve recalling it, plus Ant-Man/Cyclops shots. Original studio URL, energy identification, unique frames and timecodes unverified. Compare [December 7 official clip](https://www.youtube.com/watch?v=Grd_L0JjeOk) and [December 8 hero montage report](https://comicbook.com/movies/news/ant-man-mr-fantastic-show-off-their-powers-in-new-doomsday-character-teaser-video/). [Disney+ premiere event](https://www.disneyplus.com/browse/entity-5bc2d42d-be58-4356-9615-2aba0c36d948) is red-carpet promotion, not a film stream. No new MLB crossover authenticated. [Ledger](../news/2026-12-13.md).
