@@ -1,5 +1,7 @@
 # News index
 
+- **[2026-12-14 — Magneto partner clip, director denial and Disney+ promotion](2026-12-14.md):** Dec. 13 Fortnite footage reporting and direct Joe Russo interview; Dec. 14 Disney creator campaign and official five-minute featurette link. No new MLB or full trailer authenticated; US Dec. 18 unchanged.
+
 - **[2026-12-13 — reported Thor/Steve spot and premiere verification](2026-12-13.md):** Dec. 13 secondary spot reporting; Dec. 11 director interview and direct Disney+ premiere listing newly indexed. Dec. 8 hero montage comparison; no authenticated unique frames, new MLB crossover or theory upgrade.
 
 - **[2026-12-12 — Haazareth identification and countdown campaign](2026-12-12.md):** Dec. 11 official park names and reported social countdown assets; Dec. 10 official Xbox partner promo backfilled; Dec. 11–12 interviews and unverified theater credits claim. Historical occult comic parallels, no new verified film mechanics or US date change.
