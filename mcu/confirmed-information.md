@@ -1,5 +1,9 @@
 # Avengers: Doomsday — verified facts tracker
 
+## December 14 archive — director denial and official campaign
+
+[JOE Dec. 13 original interview](https://www.joe.ie/movies-tv/avengers-doomsday-cillian-murphy-dr-doom-colin-farrell-russo-brothers-interview-899543) records Joe Russo denying Cillian Murphy appears. On-record statement, not independent final-cut verification. [Disney Dec. 14](https://thewaltdisneycompany.com/news/tiktok-on-disney-plus-launch/) confirms upcoming TikTok creator collaboration and links a five-minute Disney+ featurette. [Official film page](https://movies.disney.com/avengers-doomsday) retains Dec. 18 US and PG-13. [Ledger](../news/2026-12-14.md).
+
 ## December 13 archive — premiere event and director interview
 
 [Official Disney+ event listing](https://www.disneyplus.com/browse/entity-5bc2d42d-be58-4356-9615-2aba0c36d948) confirms Los Angeles premiere coverage; [ABC December 11](https://abcnews.com/culture/story/avengers-doomsday-film-what-to-know/?id=138856236) gives December 14 at 9 PM ET. Earlier announcement, newly indexed direct link; not a feature-film stream. [GamesRadar director interview](https://www.gamesradar.com/entertainment/marvel-movies/the-russo-brothers-say-there-are-so-many-surprises-in-avengers-doomsday-that-havent-been-revealed-including-unannounced-characters-see-this-sooner-rather-than-later/) reports undisclosed characters, not specific casting confirmation. [Disney film page](https://movies.disney.com/avengers-doomsday) retains PG-13 and US December 18. [Ledger](../news/2026-12-13.md).
