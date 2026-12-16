@@ -1,5 +1,7 @@
 # News index
 
+- **[2026-12-16 — reviews, UK opening, WWE and comics retail](2026-12-16.md):** Dec. 15–16 professional reviews, Dec. 15 official Feige interview and WWE event, Dec. 16 UK opening and distributor comics promotion. No new theatrical footage authenticated; US Dec. 18 unchanged.
+
 - **[2026-12-14 — Magneto partner clip, director denial and Disney+ promotion](2026-12-14.md):** Dec. 13 Fortnite footage reporting and direct Joe Russo interview; Dec. 14 Disney creator campaign and official five-minute featurette link. No new MLB or full trailer authenticated; US Dec. 18 unchanged.
 
 - **[2026-12-13 — reported Thor/Steve spot and premiere verification](2026-12-13.md):** Dec. 13 secondary spot reporting; Dec. 11 director interview and direct Disney+ premiere listing newly indexed. Dec. 8 hero montage comparison; no authenticated unique frames, new MLB crossover or theory upgrade.
