@@ -1,5 +1,9 @@
 # Avengers: Doomsday — verified facts tracker
 
+## December 16 archive — UK opening and US date
+
+[Disney+ UK Dec. 16](https://www.disneyplus.com/en-gb/explore/articles/avengers-doomsday) confirms current exclusive cinema exhibition; [Disney corporate newsroom](https://thewaltdisneycompany.com/news/?int_cmp=allthingsic) retains US Dec. 18. No date change or confirmed film streaming date. Professional reviews are post-screening reporting, not studio plot announcements. [Ledger](../news/2026-12-16.md).
+
 ## December 14 archive — director denial and official campaign
 
 [JOE Dec. 13 original interview](https://www.joe.ie/movies-tv/avengers-doomsday-cillian-murphy-dr-doom-colin-farrell-russo-brothers-interview-899543) records Joe Russo denying Cillian Murphy appears. On-record statement, not independent final-cut verification. [Disney Dec. 14](https://thewaltdisneycompany.com/news/tiktok-on-disney-plus-launch/) confirms upcoming TikTok creator collaboration and links a five-minute Disney+ featurette. [Official film page](https://movies.disney.com/avengers-doomsday) retains Dec. 18 US and PG-13. [Ledger](../news/2026-12-14.md).
