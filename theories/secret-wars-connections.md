@@ -1,5 +1,9 @@
 # Theory: *Secret Wars* connections
 
+## December 16 archive — post-screening evidence
+
+[Straits Times Dec. 16](https://www.straitstimes.com/life/entertainment/avengers-doomsday-stokes-just-enough-curiosity-and-nostalgia-but-leaves-big-questions-unanswered) describes three realities facing collision; [EW Dec. 16 review roundup](https://ew.com/avengers-doomsday-review-roundup-12383517) documents mixed reception and praise for Doom. Stronger post-screening support for thematic parallels with Hickman's New Avengers and Time Runs Out, not confirmation of literal adaptation. Preserve distinction between 2027 setting and 2026 ending; no independent verification of God Emperor title or Battleworld creation mechanics. [Ledger](../news/2026-12-16.md).
+
 ## December 14 archive — identity denial and reported magnetic confrontation
 
 [JOE Dec. 13](https://www.joe.ie/movies-tv/avengers-doomsday-cillian-murphy-dr-doom-colin-farrell-russo-brothers-interview-899543) directly contradicts Murphy-as-Doom speculation via Joe Russo's denial. [Dark Horizons Dec. 13](https://www.darkhorizons.com/doom-vs-magneto-in-avengers-fight-clip/) describes Magneto attacking Doom; mechanism of resistance remains unknown. [Marvel One World Under Doom guide](https://share.marvel.com/comics/discover/2493/one-world-under-doom) supplies magical-power precedent, not proof of film mechanics. No Battleworld or God Emperor upgrade. [Ledger](../news/2026-12-14.md).
