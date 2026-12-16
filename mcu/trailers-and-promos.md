@@ -1,5 +1,9 @@
 # Trailers, teasers, TV spots and sports promotions
 
+## December 16 archive — premiere interview and WWE follow-up
+
+[Marvel official Feige interview](https://www.youtube.com/watch?v=oM8IJjONB7I) published Dec. 15; interview, not theatrical footage. [ESPN Dec. 16 feature](https://espnpressroom.com/feature/how-espn-and-disney-joined-forces-with-wwe-to-bring-worlds-collide-doomsday-to-life/) follows the already announced Dec. 15 WWE event; Dec. 16 streaming presentation is partner entertainment. No new MLB or full trailer authenticated; direct playback and timecodes unavailable. [Ledger](../news/2026-12-16.md).
+
 ## December 14 archive — partner clip and official featurette
 
 Dec. 13 [Fortnite Reload video link recovered from Geektown embed](https://www.youtube.com/watch?v=DfVoi9rCOTg); [Dec. 13 Dark Horizons report](https://www.darkhorizons.com/doom-vs-magneto-in-avengers-fight-clip/) describes extended Magneto/Doom confrontation. Direct playback and unique frames unverified. Dec. 14 [Disney announcement](https://thewaltdisneycompany.com/news/tiktok-on-disney-plus-launch/) links [A Special Look](https://www.disneyplus.com/browse/entity-29e7912c-3d41-400d-9565-fba475559b48), five minutes, TV-14; exact upload date and scenes unverified. Creator content is separate from theatrical footage. [Ledger](../news/2026-12-14.md).
