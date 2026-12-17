@@ -1,5 +1,9 @@
 # Theory: Battleworld
 
+## CURRENT assessment — December 17 archive (ending spoiler warning)
+
+[GamesRadar Dec. 16 post-screening account](https://www.gamesradar.com/entertainment/marvel-movies/avengers-secret-wars-will-feature-new-versions-of-your-favorite-marvel-heroes-heres-who-is-introduced-in-doomsday/) explicitly reports Battleworld and God Emperor Doom in the Doomsday ending. Status now **REPORTED post-screening**, not independently viewed or studio-confirmed. Feige's earlier executive description of the 2027 composite setting remains on-record. Exact creation mechanics, power source and sequel outcome remain unverified. Older assessments below are historical. [Ledger](../news/2026-12-17.md).
+
 ## CURRENT assessment — November 25 archive of November 24, 2 p.m. ET interview
 
 **ON-RECORD SETTING CONFIRMATION FOR SECRET WARS (2027):** [Feige's separate EW interview](https://ew.com/avengers-secret-wars-launching-pad-2028-movies-imagination-gone-wild-exclusive-12263231) describes the sequel as set on one planet encompassing different worlds and settings. He connects the premise to the aftermath of an incursion catastrophe and Doom's subsequent actions. EW identifies the concept as Battleworld. This materially upgrades the **Battleworld-style premise in Secret Wars** from hypothesis to executive-described setting, superseding older blanket uncertainty below for that sequel only.
