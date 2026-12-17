@@ -1,5 +1,9 @@
 # Trailers, teasers, TV spots and sports promotions
 
+## December 17 archive — regional upload and MLB backcheck
+
+[The Power of Doom](https://www.youtube.com/watch?v=G4FG0b9Terk) verified Marvel channel metadata Dec. 16; [third-party index](https://trari.com/en/c/marvel/) gives Dec. 17 and 52 seconds. Date discrepancy retained; no direct playback, unique frames or timestamps verified. [Dec. 17 DodgerBlue](https://dodgerblue.com/freddie-freeman-avengers-doomsday-mlb-ad/2026/12/17/) recirculates MLB's Nov. 11 hammer-lifting ad, not new footage. [ABC Dec. 15](https://abc.com/news/b5f663ff-92f5-4fcc-94fd-44a8d706b3f8/category/2743918) confirms 82-minute premiere replay. [Ledger](../news/2026-12-17.md).
+
 ## December 16 archive — premiere interview and WWE follow-up
 
 [Marvel official Feige interview](https://www.youtube.com/watch?v=oM8IJjONB7I) published Dec. 15; interview, not theatrical footage. [ESPN Dec. 16 feature](https://espnpressroom.com/feature/how-espn-and-disney-joined-forces-with-wwe-to-bring-worlds-collide-doomsday-to-life/) follows the already announced Dec. 15 WWE event; Dec. 16 streaming presentation is partner entertainment. No new MLB or full trailer authenticated; direct playback and timecodes unavailable. [Ledger](../news/2026-12-16.md).
