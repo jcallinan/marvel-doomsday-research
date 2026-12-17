@@ -1,5 +1,9 @@
 # Avengers: Doomsday — verified facts tracker
 
+## December 17 archive — expanded credits and previews
+
+[D23 Dec. 16](https://d23.com/what-to-know-before-avengers-doomsday-premieres/) names Kate Bishop/Hailee Steinfeld and Victor von Doom/RDJ. [ABC Dec. 14 article](https://abc.com/news/9e7bd791-cf36-4092-b086-81f944c36b32/category/2743918) currently credits Vellani and Steinfeld; revision date unknown. Kamala casting already archived Dec. 10; no formal Young Avengers confirmation. [AMC Dec. 14](https://investor.amctheatres.com/news-events/press-releases/detail/448/avengers-doomsday-and-dune-part-three-combine-for-more-than-100-million-in-global-advance-ticket-sales-at-amc-theatres-and-odeon-cinemas-an-all-time-company-record) confirms Dec. 17 previews and combined two-film advance sales over $100M, not Doomsday-only gross. US official opening Dec. 18 unchanged. [Ledger](../news/2026-12-17.md).
+
 ## December 16 archive — UK opening and US date
 
 [Disney+ UK Dec. 16](https://www.disneyplus.com/en-gb/explore/articles/avengers-doomsday) confirms current exclusive cinema exhibition; [Disney corporate newsroom](https://thewaltdisneycompany.com/news/?int_cmp=allthingsic) retains US Dec. 18. No date change or confirmed film streaming date. Professional reviews are post-screening reporting, not studio plot announcements. [Ledger](../news/2026-12-16.md).
