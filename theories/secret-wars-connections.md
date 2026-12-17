@@ -1,5 +1,9 @@
 # Theory: *Secret Wars* connections
 
+## December 17 archive — post-screening evidence upgrade (spoiler warning)
+
+[GamesRadar Dec. 16 post-screening report — ending spoilers](https://www.gamesradar.com/entertainment/marvel-movies/avengers-secret-wars-will-feature-new-versions-of-your-favorite-marvel-heroes-heres-who-is-introduced-in-doomsday/) explicitly describes Battleworld and God Emperor Doom in the ending. Upgrade to **REPORTED**, not independent viewing or official studio confirmation; supersedes older blanket uncertainty. Exact power mechanics and sequel outcomes remain unverified. Hickman's 2015 Secret Wars remains the strongest comic comparison; Kate Bishop/Cassie casting also warrants Children's Crusade research, not a confirmed adaptation. [Ledger](../news/2026-12-17.md).
+
 ## December 16 archive — post-screening evidence
 
 [Straits Times Dec. 16](https://www.straitstimes.com/life/entertainment/avengers-doomsday-stokes-just-enough-curiosity-and-nostalgia-but-leaves-big-questions-unanswered) describes three realities facing collision; [EW Dec. 16 review roundup](https://ew.com/avengers-doomsday-review-roundup-12383517) documents mixed reception and praise for Doom. Stronger post-screening support for thematic parallels with Hickman's New Avengers and Time Runs Out, not confirmation of literal adaptation. Preserve distinction between 2027 setting and 2026 ending; no independent verification of God Emperor title or Battleworld creation mechanics. [Ledger](../news/2026-12-16.md).
