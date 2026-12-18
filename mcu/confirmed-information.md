@@ -1,5 +1,9 @@
 # Avengers: Doomsday — verified facts tracker
 
+## December 18, 2026 — theatrical opening and official characterization
+
+[Disney+ guide revised December 18](https://www.disneyplus.com/explore/articles/avengers-doomsday) confirms US theatrical opening and current theatrical exclusivity, superseding earlier scheduled-release wording. Victor rules Latveria and combines science and sorcery; Disney says a Tony Stark connection remains unconfirmed, not categorically impossible. [Release-day ledger](../news/2026-12-18.md).
+
 ## December 17 archive — expanded credits and previews
 
 [D23 Dec. 16](https://d23.com/what-to-know-before-avengers-doomsday-premieres/) names Kate Bishop/Hailee Steinfeld and Victor von Doom/RDJ. [ABC Dec. 14 article](https://abc.com/news/9e7bd791-cf36-4092-b086-81f944c36b32/category/2743918) currently credits Vellani and Steinfeld; revision date unknown. Kamala casting already archived Dec. 10; no formal Young Avengers confirmation. [AMC Dec. 14](https://investor.amctheatres.com/news-events/press-releases/detail/448/avengers-doomsday-and-dune-part-three-combine-for-more-than-100-million-in-global-advance-ticket-sales-at-amc-theatres-and-odeon-cinemas-an-all-time-company-record) confirms Dec. 17 previews and combined two-film advance sales over $100M, not Doomsday-only gross. US official opening Dec. 18 unchanged. [Ledger](../news/2026-12-17.md).
