@@ -1,5 +1,7 @@
 # News index
 
+- **[2026-12-18 — US theatrical opening and release-day source audit](2026-12-18.md):** Disney confirms theatrical release and distinguishes Victor from unconfirmed Tony Stark theories; preliminary Thursday preview revenue reported at $72–75 million. No new unique footage authenticated.
+
 - **[2026-12-17 — release-eve source audit](2026-12-17.md):** Dec. 16 D23 cast guide, Dec. 15–16 production interview, regional Power of Doom upload, older MLB promotion recheck and AMC combined advance sales. Spoiler-sensitive theory evidence separately labeled. US Dec. 18 unchanged.
 
 - **[2026-12-16 — reviews, UK opening, WWE and comics retail](2026-12-16.md):** Dec. 15–16 professional reviews, Dec. 15 official Feige interview and WWE event, Dec. 16 UK opening and distributor comics promotion. No new theatrical footage authenticated; US Dec. 18 unchanged.
