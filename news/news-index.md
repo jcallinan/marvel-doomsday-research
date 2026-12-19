@@ -1,5 +1,7 @@
 # News index
 
+- **[2026-12-19 — opening reception, sequel preparation and Doom origin comparisons](2026-12-19.md):** Dec. 19 executive-memo reporting updates previews to $75M; reported B CinemaScore; Dec. 18 sequel preparation and gaming promotion; spoiler-labeled post-screening origin comparisons. No new unique theatrical footage authenticated.
+
 - **[2026-12-18 — US theatrical opening and release-day source audit](2026-12-18.md):** Disney confirms theatrical release and distinguishes Victor from unconfirmed Tony Stark theories; preliminary Thursday preview revenue reported at $72–75 million. No new unique footage authenticated.
 
 - **[2026-12-17 — release-eve source audit](2026-12-17.md):** Dec. 16 D23 cast guide, Dec. 15–16 production interview, regional Power of Doom upload, older MLB promotion recheck and AMC combined advance sales. Spoiler-sensitive theory evidence separately labeled. US Dec. 18 unchanged.
