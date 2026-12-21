@@ -1,5 +1,9 @@
 # Avengers: Doomsday — verified facts tracker
 
+## December 21 archive — December 20 official opening-weekend estimates
+
+[Disney's December 20 announcement](https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/) confirms the studio published estimates of $365M domestic and $975M worldwide, projecting a domestic record and second-largest global debut. [AP December 21](https://apnews.com/article/4549d0e79e1546418144cca71bb7b836) corroborates the figures; final Monday actuals not independently established. [Original-date ledger](../news/2026-12-20.md) and [December 21 follow-up](../news/2026-12-21.md).
+
 ## December 18, 2026 — theatrical opening and official characterization
 
 [Disney+ guide revised December 18](https://www.disneyplus.com/explore/articles/avengers-doomsday) confirms US theatrical opening and current theatrical exclusivity, superseding earlier scheduled-release wording. Victor rules Latveria and combines science and sorcery; Disney says a Tony Stark connection remains unconfirmed, not categorically impossible. [Release-day ledger](../news/2026-12-18.md).
