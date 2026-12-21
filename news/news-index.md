@@ -1,5 +1,9 @@
 # News index
 
+- **[2026-12-21 — weekend corroboration and comic research](2026-12-21.md):** AP and Variety corroborate Dec. 20 studio estimates; regional grosses and new spoiler breakdown research lead. No final actuals or new unique footage authenticated.
+
+- **[2026-12-20 — opening day and studio weekend estimates](2026-12-20.md):** Backfilled Dec. 21; Disney's Dec. 20 estimates of $365M domestic and $975M worldwide; Dec. 19–20 opening-day reporting and editorial comic comparisons.
+
 - **[2026-12-19 — opening reception, sequel preparation and Doom origin comparisons](2026-12-19.md):** Dec. 19 executive-memo reporting updates previews to $75M; reported B CinemaScore; Dec. 18 sequel preparation and gaming promotion; spoiler-labeled post-screening origin comparisons. No new unique theatrical footage authenticated.
 
 - **[2026-12-18 — US theatrical opening and release-day source audit](2026-12-18.md):** Disney confirms theatrical release and distinguishes Victor from unconfirmed Tony Stark theories; preliminary Thursday preview revenue reported at $72–75 million. No new unique footage authenticated.
