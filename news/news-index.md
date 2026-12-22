@@ -1,5 +1,7 @@
 # News index
 
+- **[2026-12-22 — Secret Wars transition and Doomsday follow-up](2026-12-22.md):** Feige reset remarks, cast publicity, revised Disney worldwide figure and sequel production research.
+
 - **[2026-12-21 — weekend corroboration and comic research](2026-12-21.md):** AP and Variety corroborate Dec. 20 studio estimates; regional grosses and new spoiler breakdown research lead. No final actuals or new unique footage authenticated.
 
 - **[2026-12-20 — opening day and studio weekend estimates](2026-12-20.md):** Backfilled Dec. 21; Disney's Dec. 20 estimates of $365M domestic and $975M worldwide; Dec. 19–20 opening-day reporting and editorial comic comparisons.
