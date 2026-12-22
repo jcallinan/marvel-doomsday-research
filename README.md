@@ -1,8 +1,12 @@
-# Marvel Doomsday Research
+# Marvel Secret Wars Research
 
 An **unofficial, community-maintained, evidence-first** archive of Doctor Doom comics, *Avengers: Doomsday* news, promotional videos, and film theories. Spoilers may appear.
 
-## Start here
+## Secret Wars — primary research focus
+
+[Start here](secret-wars/README.md). Transition initiated December 22, 2026. All Doomsday research remains available at its existing paths.
+
+## Doomsday archive and Doctor Doom research
 
 - [Comic reading order](comics/reading-order.md) · [Major appearances](comics/major-appearances.md) · [Origins](comics/origins/victor-von-doom.md)
 - [Powers](character/powers-and-abilities.md) · [Latveria](character/latveria.md) · [Relationships](character/relationships.md) · [Variants](character/alternate-versions.md)
@@ -12,4 +16,4 @@ An **unofficial, community-maintained, evidence-first** archive of Doctor Doom c
 
 **Evidence standard:** tag movie claims `confirmed`, `reported`, `rumor`, or `theory`, date entries, and cite original URLs. Comic canon is not evidence of film canon. Do not rehost copyrighted comics or video.
 
-**Unofficial fan project.** Not affiliated with Marvel, Disney, or Marvel Studios. Film release date currently tracked: December 18, 2026; reverify against official announcements.
+**Unofficial fan project.** Not affiliated with Marvel, Disney, or Marvel Studios. Historical Doomsday US release date: December 18, 2026. Track future Secret Wars announcements separately.
