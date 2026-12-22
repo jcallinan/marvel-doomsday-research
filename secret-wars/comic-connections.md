@@ -1,0 +1,3 @@
+# Secret Wars comic research
+
+Research leads, not confirmed film adaptations: Secret Wars (1984) #1–12; Secret Wars (2015) #1–9; New Avengers (2013–2015); Avengers: Time Runs Out; Fantastic Four Annual #2 (1964); Books of Doom #1–6; Triumph and Torment (1989); One World Under Doom (2025). Compare Battleworld, incursions, Doom's motivations and the reconstruction of reality. See [Marvel's 2015 guide](https://share.marvel.com/comics/discover/508/secret-wars) and [existing theory ledger](../theories/secret-wars-connections.md).
