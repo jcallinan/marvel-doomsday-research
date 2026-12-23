@@ -1,5 +1,9 @@
 # Theory: *Secret Wars* connections
 
+## December 23 archive — SPOILERS
+
+[Ledger](../news/2026-12-23.md): Russo interview coverage leaves Stark/Doom variant relationship unresolved; Feige's single-universe framing strengthens thematic reset comparison. Planet Hulk (2015) #1–5 is a research lead for the reported credits scene. No exact adaptation confirmed.
+
 ## December 17 archive — post-screening evidence upgrade (spoiler warning)
 
 [GamesRadar Dec. 16 post-screening report — ending spoilers](https://www.gamesradar.com/entertainment/marvel-movies/avengers-secret-wars-will-feature-new-versions-of-your-favorite-marvel-heroes-heres-who-is-introduced-in-doomsday/) explicitly describes Battleworld and God Emperor Doom in the ending. Upgrade to **REPORTED**, not independent viewing or official studio confirmation; supersedes older blanket uncertainty. Exact power mechanics and sequel outcomes remain unverified. Hickman's 2015 Secret Wars remains the strongest comic comparison; Kate Bishop/Cassie casting also warrants Children's Crusade research, not a confirmed adaptation. [Ledger](../news/2026-12-17.md).
