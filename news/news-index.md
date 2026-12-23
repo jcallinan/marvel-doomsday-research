@@ -1,5 +1,7 @@
 # News index
 
+- **[2026-12-23 — Secret Wars interviews and exhibition changes](2026-12-23.md):** Feige single-universe remarks, Russo interview, expanded post-credits access and promotional clues; casting remains qualified.
+
 - **[2026-12-22 — Secret Wars transition and Doomsday follow-up](2026-12-22.md):** Feige reset remarks, cast publicity, revised Disney worldwide figure and sequel production research.
 
 - **[2026-12-21 — weekend corroboration and comic research](2026-12-21.md):** AP and Variety corroborate Dec. 20 studio estimates; regional grosses and new spoiler breakdown research lead. No final actuals or new unique footage authenticated.
