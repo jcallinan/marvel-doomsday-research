@@ -1,5 +1,9 @@
 # Trailers, teasers, TV spots and sports promotions
 
+## December 24 archive — December 21 MLB feature and premiere publicity
+
+[MLB December 21](https://www.mlb.com/news/mlb-and-marvel-bring-ebbets-field-to-life-in-avengers-doomsday) documents production collaboration on Ebbets Field. [ABC December 24](https://abcnews.com/video/139165578/) covers Make-A-Wish premiere publicity. Neither establishes new theatrical footage. [Ledger](../news/2026-12-24.md).
+
 ## December 17 archive — regional upload and MLB backcheck
 
 [The Power of Doom](https://www.youtube.com/watch?v=G4FG0b9Terk) verified Marvel channel metadata Dec. 16; [third-party index](https://trari.com/en/c/marvel/) gives Dec. 17 and 52 seconds. Date discrepancy retained; no direct playback, unique frames or timestamps verified. [Dec. 17 DodgerBlue](https://dodgerblue.com/freddie-freeman-avengers-doomsday-mlb-ad/2026/12/17/) recirculates MLB's Nov. 11 hammer-lifting ad, not new footage. [ABC Dec. 15](https://abc.com/news/b5f663ff-92f5-4fcc-94fd-44a8d706b3f8/category/2743918) confirms 82-minute premiere replay. [Ledger](../news/2026-12-17.md).
