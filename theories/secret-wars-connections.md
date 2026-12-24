@@ -1,5 +1,9 @@
 # Theory: *Secret Wars* connections
 
+## December 24 archive — SPOILERS
+
+[EW Battleworld interview](https://ew.com/avengers-secret-wars-battleworld-cross-pollination-of-genres-12407570) supports genre-diverse domains, not literal adaptation. [EW Stark interview](https://ew.com/avengers-doomsday-tony-stark-variant-reveal-partly-robert-downey-jr-idea-12403101) attributes the alternate Stark reveal partly to Downey and links it to the 2015 escape-ship concept. Doom's identity remains unresolved. [Ledger](../news/2026-12-24.md).
+
 ## December 23 archive — SPOILERS
 
 [Ledger](../news/2026-12-23.md): Russo interview coverage leaves Stark/Doom variant relationship unresolved; Feige's single-universe framing strengthens thematic reset comparison. Planet Hulk (2015) #1–5 is a research lead for the reported credits scene. No exact adaptation confirmed.
