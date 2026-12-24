@@ -1,5 +1,7 @@
 # News index
 
+- **[2026-12-24 — Battleworld direction and production schedule](2026-12-24.md):** New director interviews, January–April filming window, no extended cut planned, comic parallels and December 21 MLB production feature backfill.
+
 - **[2026-12-23 — Secret Wars interviews and exhibition changes](2026-12-23.md):** Feige single-universe remarks, Russo interview, expanded post-credits access and promotional clues; casting remains qualified.
 
 - **[2026-12-22 — Secret Wars transition and Doomsday follow-up](2026-12-22.md):** Feige reset remarks, cast publicity, revised Disney worldwide figure and sequel production research.
