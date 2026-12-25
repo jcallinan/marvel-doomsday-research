@@ -1,5 +1,9 @@
 # Theory: *Secret Wars* connections
 
+## December 25 archive — SPOILERS
+
+[GamesRadar December 24](https://www.gamesradar.com/entertainment/marvel-movies/confusing-us-all-joe-russo-says-victor-von-doom-ascended-to-god-emperor-doom-status-before-the-events-of-avengers-doomsday/) reports Joe Russo's qualified suggestion that Doom's God Emperor status predates Doomsday. Compare the 2015 comic chronology; exact ascension mechanism and timing remain unresolved. [Ledger](../news/2026-12-25.md).
+
 ## December 24 archive — SPOILERS
 
 [EW Battleworld interview](https://ew.com/avengers-secret-wars-battleworld-cross-pollination-of-genres-12407570) supports genre-diverse domains, not literal adaptation. [EW Stark interview](https://ew.com/avengers-doomsday-tony-stark-variant-reveal-partly-robert-downey-jr-idea-12403101) attributes the alternate Stark reveal partly to Downey and links it to the 2015 escape-ship concept. Doom's identity remains unresolved. [Ledger](../news/2026-12-24.md).
