@@ -1,5 +1,9 @@
 # Secret Wars evidence tracker
 
+## December 25 archive — interview evidence refinement
+
+[Collider December 24](https://www.youtube.com/watch?v=sGqptBf1xo8) provides direct interview metadata and description supporting London filming, first week of January through tentative late April, and very limited previously filmed material. [Collider December 23](https://www.youtube.com/watch?v=woT6bOw7mWU) discusses a possible three-hour runtime, not a finalized duration. [Ledger](../news/2026-12-25.md).
+
 ## December 24 archive — on-record director statements
 
 [EW](https://ew.com/joe-and-anthony-russo-address-extended-cut-avengers-doomsday-12410893) reports December 17, 2027 remains the target and script development has lasted nearly two years. [GamesRadar December 23](https://www.gamesradar.com/entertainment/marvel-movies/the-russo-brothers-clarify-when-avengers-secret-wars-films-saying-theyll-make-it-so-quickly-thanks-to-movie-magic/) reports early January through tentative late April filming. Prior footage extent remains disputed; see [ledger](../news/2026-12-24.md). No new studio-confirmed cast.
