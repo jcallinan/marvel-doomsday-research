@@ -1,5 +1,7 @@
 # News index
 
+- **[2026-12-26 — domestic box-office actuals and sequel source audit](2026-12-26.md):** Opening actuals and Christmas Eve domestic milestone; attributed January 6 start and possible Spain location; holiday publicity deduplicated.
+
 - **[2026-12-25 — Doom chronology and Christmas publicity](2026-12-25.md):** December 24 director remarks on God Emperor status, December 25 cast publicity, primary Collider interview links and reported billion-dollar milestone timing.
 
 - **[2026-12-24 — Battleworld direction and production schedule](2026-12-24.md):** New director interviews, January–April filming window, no extended cut planned, comic parallels and December 21 MLB production feature backfill.
