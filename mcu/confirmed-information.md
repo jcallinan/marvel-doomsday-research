@@ -1,5 +1,9 @@
 # Avengers: Doomsday — verified facts tracker
 
+## December 26 archive — industry tracker figures (reported)
+
+[The Numbers December 24](https://www.the-numbers.com/news/261990830-Holiday-theater-counts-Avengers-holds-its-ground-against-a-barrage-of-new-releases) reports $365.32M domestic opening actuals; [Box Office Mojo December 25 snapshot](https://www.boxofficemojo.com/date/2026-12-24/weekly/?sort=2026-12-21) gives $365,317,242 through December 20. Christmas Eve cumulative domestic reported at $519.74M; see [ledger](../news/2026-12-26.md). Tracker data subject to revision; earlier studio estimates retained below.
+
 ## December 21 archive — December 20 official opening-weekend estimates
 
 [Disney's December 20 announcement](https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/) confirms the studio published estimates of $365M domestic and $975M worldwide, projecting a domestic record and second-largest global debut. [AP December 21](https://apnews.com/article/4549d0e79e1546418144cca71bb7b836) corroborates the figures; final Monday actuals not independently established. [Original-date ledger](../news/2026-12-20.md) and [December 21 follow-up](../news/2026-12-21.md).
