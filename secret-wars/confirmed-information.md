@@ -1,5 +1,9 @@
 # Secret Wars evidence tracker
 
+## December 26 archive — attributed production details
+
+[Digital Spy, updated December 22](https://www.digitalspy.com/movies/a74696967/avengers-secret-wars-release-date/) attributes January 6, 2027 start to Russo's premiere remarks. [Economic Times December 25](https://m.economictimes.com/entertainment/ott/avengers-secret-wars-when-will-principal-photography-start-and-end-heres-complete-filming-schedule-and-production-concerns/articleshow/137017281.cms) reports possible Almería filming in early February, not studio-confirmed. [Ledger](../news/2026-12-26.md).
+
 ## December 25 archive — interview evidence refinement
 
 [Collider December 24](https://www.youtube.com/watch?v=sGqptBf1xo8) provides direct interview metadata and description supporting London filming, first week of January through tentative late April, and very limited previously filmed material. [Collider December 23](https://www.youtube.com/watch?v=woT6bOw7mWU) discusses a possible three-hour runtime, not a finalized duration. [Ledger](../news/2026-12-25.md).
