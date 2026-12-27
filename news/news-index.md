@@ -1,5 +1,7 @@
 # News index
 
+- **[2026-12-27 — second-weekend estimates and Battleworld research](2026-12-27.md):** Reported $1.5B worldwide milestone and Sunday estimates; spoiler-labeled domain comparisons, no confirmed new casting.
+
 - **[2026-12-26 — domestic box-office actuals and sequel source audit](2026-12-26.md):** Opening actuals and Christmas Eve domestic milestone; attributed January 6 start and possible Spain location; holiday publicity deduplicated.
 
 - **[2026-12-25 — Doom chronology and Christmas publicity](2026-12-25.md):** December 24 director remarks on God Emperor status, December 25 cast publicity, primary Collider interview links and reported billion-dollar milestone timing.
