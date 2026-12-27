@@ -1,5 +1,9 @@
 # Avengers: Doomsday — verified facts tracker
 
+## December 27 archive — second-weekend estimates (reported)
+
+[TheWrap December 27](https://www.thewrap.com/creative-content/movies/avengers-doomsday-crosses-1-5-billion/) reports over $1.5B worldwide cumulative, $118M domestic and $262M global second weekend. Sunday estimates, not final actuals. [Ledger](../news/2026-12-27.md).
+
 ## December 26 archive — industry tracker figures (reported)
 
 [The Numbers December 24](https://www.the-numbers.com/news/261990830-Holiday-theater-counts-Avengers-holds-its-ground-against-a-barrage-of-new-releases) reports $365.32M domestic opening actuals; [Box Office Mojo December 25 snapshot](https://www.boxofficemojo.com/date/2026-12-24/weekly/?sort=2026-12-21) gives $365,317,242 through December 20. Christmas Eve cumulative domestic reported at $519.74M; see [ledger](../news/2026-12-26.md). Tracker data subject to revision; earlier studio estimates retained below.
