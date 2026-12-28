@@ -1,5 +1,9 @@
 # Trailers, teasers, TV spots and sports promotions
 
+## December 28 archive — December 27 critics spot (reported)
+
+[ComicBookMovie December 28](https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-tv-spot-focuses-on-doctor-doom-as-russo-brothers-tease-post-credits-scene-implications-a231720) embeds a December 27 Marvel Studios post with a [linked asset](https://t.co/GLxIimHQb9). Doom-focused critics promotion; original playback, duration and unique frames unverified. No new MLB asset authenticated. [Ledger](../news/2026-12-28.md).
+
 ## December 24 archive — December 21 MLB feature and premiere publicity
 
 [MLB December 21](https://www.mlb.com/news/mlb-and-marvel-bring-ebbets-field-to-life-in-avengers-doomsday) documents production collaboration on Ebbets Field. [ABC December 24](https://abcnews.com/video/139165578/) covers Make-A-Wish premiere publicity. Neither establishes new theatrical footage. [Ledger](../news/2026-12-24.md).
