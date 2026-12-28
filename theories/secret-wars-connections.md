@@ -1,5 +1,9 @@
 # Theory: *Secret Wars* connections
 
+## December 28 archive — SPOILERS
+
+[ComicBookMovie December 28](https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-tv-spot-focuses-on-doctor-doom-as-russo-brothers-tease-post-credits-scene-implications-a231720) attributes a war-tribe description of the Red Hulk group to Joe Russo. [The Playlist](https://theplaylist.net/russos-doomsday-post-credit-scene-avengers-secret-wars-20261228/) relays the fantasy-direction rationale. Original CBR interview inaccessible; no Harrison Ford casting or literal Planet Hulk adaptation established. [Ledger](../news/2026-12-28.md).
+
 ## December 25 archive — SPOILERS
 
 [GamesRadar December 24](https://www.gamesradar.com/entertainment/marvel-movies/confusing-us-all-joe-russo-says-victor-von-doom-ascended-to-god-emperor-doom-status-before-the-events-of-avengers-doomsday/) reports Joe Russo's qualified suggestion that Doom's God Emperor status predates Doomsday. Compare the 2015 comic chronology; exact ascension mechanism and timing remain unresolved. [Ledger](../news/2026-12-25.md).
