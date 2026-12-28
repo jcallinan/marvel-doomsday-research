@@ -1,5 +1,9 @@
 # Secret Wars comic research
 
+## December 28 — SPOILERS: publisher corroboration
+
+Marvel's [Captain Americas of the Multiverse reading list](https://share.marvel.com/comics/discover/2376/captain-americas-of-the-multiverse) identifies Planet Hulk (2015) #1 as a Steve Rogers gladiator story set in a Hulk-inhabited zone. Compare the attributed Red Hulk group commentary in the [December 28 ledger](../news/2026-12-28.md). No confirmed direct adaptation or actor return; comic interiors not inspected.
+
 ## December 27 — SPOILERS: domain comparison
 
 [SlashFilm December 27](https://www.slashfilm.com/2354762/marvel-battleworld-regions-confirmed-avengers-secret-wars/) compares reported Savage Land, Avalon and Helios with Greenland, magical domains and gladiatorial arenas. Its Technopolis and Doomstadt identifications are interpretations. Add Armor Wars (2015) as a research lead for the futuristic city; no confirmed adaptation. [Ledger](../news/2026-12-27.md).
