@@ -1,5 +1,9 @@
 # Theory: *Secret Wars* connections
 
+## December 29–30 archive — THEORY / RUMOR
+
+Reported Spanish locations motivate competing Valley of Doom (1872) and Wastelands comparisons, neither confirmed. [December 29 ledger](../news/2026-12-29.md). Alan Ritchson's AI-image self-promotion is not evidence of casting or Rune King Thor appearing. [December 30 ledger](../news/2026-12-30.md).
+
 ## December 28 archive — SPOILERS
 
 [ComicBookMovie December 28](https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-tv-spot-focuses-on-doctor-doom-as-russo-brothers-tease-post-credits-scene-implications-a231720) attributes a war-tribe description of the Red Hulk group to Joe Russo. [The Playlist](https://theplaylist.net/russos-doomsday-post-credit-scene-avengers-secret-wars-20261228/) relays the fantasy-direction rationale. Original CBR interview inaccessible; no Harrison Ford casting or literal Planet Hulk adaptation established. [Ledger](../news/2026-12-28.md).
