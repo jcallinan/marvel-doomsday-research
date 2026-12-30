@@ -1,5 +1,9 @@
 # Secret Wars comic research
 
+## December 29–30 — Western research and market context
+
+1872 (2015) #1–4 is a comparison candidate for reported Spanish Western sets; not confirmed adaptation. [December 29 ledger](../news/2026-12-29.md). [December 30 comics demand report](https://comicbook.com/movies/news/avengers-doomsday-is-helping-marvels-secret-wars-books-sell-for-big-numbers/) cites November rankings for Time Runs Out and Secret Wars (2015); rankings predate theatrical opening and are not film evidence. [Ledger](../news/2026-12-30.md).
+
 ## December 28 — SPOILERS: publisher corroboration
 
 Marvel's [Captain Americas of the Multiverse reading list](https://share.marvel.com/comics/discover/2376/captain-americas-of-the-multiverse) identifies Planet Hulk (2015) #1 as a Steve Rogers gladiator story set in a Hulk-inhabited zone. Compare the attributed Red Hulk group commentary in the [December 28 ledger](../news/2026-12-28.md). No confirmed direct adaptation or actor return; comic interiors not inspected.
