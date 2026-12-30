@@ -1,5 +1,9 @@
 # News index
 
+- **[2026-12-30 — Canon Map and comics demand](2026-12-30.md):** Reported continuity tooling, comic sales rankings and unconfirmed Thor casting speculation.
+
+- **[2026-12-29 — Spanish production locations and Doom research](2026-12-29.md):** Backfilled December 30; reported locations and qualified Western comic comparisons.
+
 - **[2026-12-28 — post-credits context, promotional backfill and box-office reconciliation](2026-12-28.md):** Attributed Red Hulk group commentary, reported December 27 critics spot, AP/Variety corroboration and revised Christmas Eve tracker figures.
 
 - **[2026-12-27 — second-weekend estimates and Battleworld research](2026-12-27.md):** Reported $1.5B worldwide milestone and Sunday estimates; spoiler-labeled domain comparisons, no confirmed new casting.
