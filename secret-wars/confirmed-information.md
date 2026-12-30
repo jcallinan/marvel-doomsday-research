@@ -1,5 +1,13 @@
 # Secret Wars evidence tracker
 
+## December 30 archive — reported continuity tooling
+
+[December 30 reporting](https://comicbookmovie.com/avengers/avengers-secret-wars/kevin-feige-details-marvels-plan-for-a-canon-map-ahead-of-avengers-secret-wars-rebooting-the-mcu-a231771) attributes Canon Map to Feige; public access and architecture unknown. [Ledger](../news/2026-12-30.md).
+
+## December 29 archive — reported Spanish locations
+
+[ComingSoon December 29](https://www.comingsoon.net/movies/news/2253029-avengers-secret-wars-new-filming-locations-spain) names MiniHollywood and Alcazaba; not studio-confirmed. [Ledger](../news/2026-12-29.md).
+
 ## December 26 archive — attributed production details
 
 [Digital Spy, updated December 22](https://www.digitalspy.com/movies/a74696967/avengers-secret-wars-release-date/) attributes January 6, 2027 start to Russo's premiere remarks. [Economic Times December 25](https://m.economictimes.com/entertainment/ott/avengers-secret-wars-when-will-principal-photography-start-and-end-heres-complete-filming-schedule-and-production-concerns/articleshow/137017281.cms) reports possible Almería filming in early February, not studio-confirmed. [Ledger](../news/2026-12-26.md).
